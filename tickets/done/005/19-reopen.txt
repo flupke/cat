@@ -1,0 +1,6 @@
+Original packed sound matches Pepper | Soft steps Pepper.wav _wave_params(nchannels=2, sampwidth=2, framerate=48000, nframes=720000, comptype='NONE', compname='not compressed') f8eba7311e09d84c9c0f10a6ba2217efb0154136a48dabbfaf1b714215bb3c67
+All 360 original rig poses, cameras, lights, focal lengths and untreated vertices match.
+All 360 carrier comparisons passed. Worst travel rounding (9.5367431640625e-07, 360, 2856)
+recapture 246.60139107704163 22d0524766ffb03bc579cbdea62a80354df54a1e463afb71678fc3483fc7c099 False
+Pepper.blend 1070246669 f936e8af65dec1abed2fb9ccd7935d8ad533448605c6a24ed86d2aaa60fc6919
+Pepper-reel.blend 1072666013 f2b3b261cd91a4adae386e25eee746e67baa70b6a9bd86ba50684507c9c354ef

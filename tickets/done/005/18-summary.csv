@@ -1,0 +1,47 @@
+test,frame,subject,result,unit,reference,samples
+pose and surface hash mismatches,1 to 97,"pose matrices, eyes, whiskers, pads, claws, face, tail and all four paw patches",0,mismatches,37673661,385
+invalid drivers,1 to 97,2181 drivers,0,invalid,0,385
+original pad records differing,1 to 96,main pads and toes,0,mismatches,01-pads.csv,1920
+whole stance floor,20.0,Front.R,9.226512531768094e-08,BU,1e-6,96
+quarter stance floor,74.25,Back.R,7.435044244630262e-05,BU,8e-5,385
+"stance Y excursion, step 1.0",81,Front toe 2.L,0.0003970475830783471,BU,0.0004 whole,96
+"stance Y excursion, step 0.25",65,Front toe 3.R,0.0005922972240490765,BU,"baseline geometry identical, no quarter-frame threshold",385
+support count,1 to 96,2 paws,48,frames,48,96
+support count,1 to 96,3 paws,48,frames,48,96
+five-pad print separation,49,.L rear touchdown 75,0.0018309477381998223,BU,"0.012, also 004 result under 0.0019","5 direct, 1 across wrap"
+skin_floor,7.0,skin,0.008495199,BU,positive,385
+claw_min_interior,26.0,one vertex per claw,0.05472454056143761,BU,positive,385
+claw_floor,91.75,claws,0.10104689,BU,positive,385
+min_hits,10.0,Carpus.L,155,triangle intersections,positive,385
+claw and skin crossings,1 to 97,18 claws,0,crossings,0,385
+groom root error,94.25,Pepper | Brushed fur (196877 roots),9.536743e-07,BU,3e-6,385
+groom root error,92.25,Pepper | Face coat (103000 roots),9.536743e-07,BU,3e-6,385
+groom root error,43.75,Pepper | Paw coat (175000 roots),4.7683716e-07,BU,3e-6,385
+groom root error,93.75,Pepper | Undercoat (444609 roots),9.536743e-07,BU,3e-6,385
+position closure,97 to 1,"skin, pads, claws, four grooms",0,BU,0,2 poses Travel off
+one-sided velocity peak,97 to 1,whole,1.8910638116449265,BU/s,1.8910638116449265 at 37673661,1/64 frame spacing
+one-sided velocity rms,97 to 1,whole,0.49086586408010635,BU/s,0.49087088035157506 at 37673661,1/64 frame spacing
+one-sided velocity peak,97 to 1,axilla,0.2121704866762409,BU/s,0.21772625223803124 at 37673661,1/64 frame spacing
+one-sided velocity rms,97 to 1,axilla,0.17760889890017725,BU/s,0.18166951491343464 at 37673661,1/64 frame spacing
+one-sided velocity peak,97 to 1,chest,0.1678682439996589,BU/s,0.2179247123316519 at 37673661,1/64 frame spacing
+one-sided velocity rms,97 to 1,chest,0.1135246497420272,BU/s,0.1873060524672793 at 37673661,1/64 frame spacing
+one-sided velocity peak,97 to 1,flank,0.4389290599458017,BU/s,0.4508572106597806 at 37673661,1/64 frame spacing
+one-sided velocity rms,97 to 1,flank,0.2100467456405301,BU/s,0.2155253203024666 at 37673661,1/64 frame spacing
+one-sided velocity peak,97 to 1,thigh,0.9174351551586102,BU/s,0.9647558048887837 at 37673661,1/64 frame spacing
+one-sided velocity rms,97 to 1,thigh,0.5045359577178298,BU/s,0.5619443121552995 at 37673661,1/64 frame spacing
+one-sided velocity peak,97 to 1,face,0.08472428989528241,BU/s,0.08472428989528241 at 37673661,1/64 frame spacing
+one-sided velocity rms,97 to 1,face,0.04816919766530652,BU/s,0.04816919766530652 at 37673661,1/64 frame spacing
+one-sided velocity peak,97 to 1,tail,0.4820776516828092,BU/s,0.4820776516828092 at 37673661,1/64 frame spacing
+one-sided velocity rms,97 to 1,tail,0.3266212035624686,BU/s,0.3266212035624686 at 37673661,1/64 frame spacing
+one-sided velocity peak,97 to 1,Back.R,0.02150062229816105,BU/s,0.02150062229816105 at 37673661,1/64 frame spacing
+one-sided velocity rms,97 to 1,Back.R,0.013393893294746403,BU/s,0.013393893294746403 at 37673661,1/64 frame spacing
+one-sided velocity peak,97 to 1,Front.R,1.0938854340432027,BU/s,1.0938854340432027 at 37673661,1/64 frame spacing
+one-sided velocity rms,97 to 1,Front.R,0.9041094045954581,BU/s,0.9041094045954581 at 37673661,1/64 frame spacing
+one-sided velocity peak,97 to 1,Back.L,1.8858042173399665,BU/s,1.8858042173399665 at 37673661,1/64 frame spacing
+one-sided velocity rms,97 to 1,Back.L,1.247662441997497,BU/s,1.247662441997497 at 37673661,1/64 frame spacing
+one-sided velocity peak,97 to 1,Front.L,0.4149800801440294,BU/s,0.4149800801440294 at 37673661,1/64 frame spacing
+one-sided velocity rms,97 to 1,Front.L,0.18531135273761934,BU/s,0.18531135273761934 at 37673661,1/64 frame spacing
+one-sided velocity peak,97 to 1,changed_loop,1.2844663380750463,BU/s,1.1569960209865722 at 37673661,1/64 frame spacing
+one-sided velocity rms,97 to 1,changed_loop,0.3814987799092077,BU/s,0.38151909624216135 at 37673661,1/64 frame spacing
+one-sided velocity peak,97 to 1,unchanged_loop,1.8910638116449265,BU/s,1.8910638116449265 at 37673661,1/64 frame spacing
+one-sided velocity rms,97 to 1,unchanged_loop,0.5345449724803367,BU/s,0.5345449343926754 at 37673661,1/64 frame spacing

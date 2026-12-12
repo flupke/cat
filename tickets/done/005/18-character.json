@@ -1,0 +1,756 @@
+{
+  "materials": {
+    "Amber iris and wet cornea": "c383e220d7b61b6183fcf4f2cdcfd9eadaccd559231bdd866d195337f26b5f40",
+    "Blue black guard hairs": "84fbac0e791aa16ac49af8220a20898addda6e00dfcf5e51335b733a3056ceb1",
+    "Claws | warm horn": "b6b30245d9320f2957d03e20ff97de46bec7b41804d4896f75536785fb94698d",
+    "Ink": "39f59c779187458f658b410997d893d98bd0447a6d7b4c90c0d6169da9fc58f7",
+    "Lip velvet": "0ac8b819db2c4f22f9ef40393d488828e4d0c5e0aae45f819814936c27232ef6",
+    "Milk enamel": "5eb5b6841d565424827c564b98204b639d1973d0834c423086106328b745640f",
+    "Mint": "28dbdc405159ac6a9a7e5518380a8db2f7f42a46d14f384ca6f53eaa714a77bb",
+    "Mouth lining": "c89b25349bc48032edda71df2758eda5adbd372470f3f3a456ae941abe55924b",
+    "Muscle 1": "91165566780ee0b0aad527b4bb49063baa7b54e7f40b696bc7e8be89ef2af2f7",
+    "Muscle 2": "d87a8b893856b4fce4ba02fc7cba50c4f9fe4e7ff08b6f6bab1713c1a9e99e6e",
+    "Muscle 3": "e67be2670af0579e08784c13c82a704f803dd305acba9fcdf744f980e20b4445",
+    "Pads | dusky rose": "bd9da4c4eba238da397ac8e240326369abe3c3421d814b1ade8a60b090651bcb",
+    "Pads | mulberry leather": "c2d97b11e2ca030c7e56ffece5a3741b2f18c23ea5ba2b44e0b5222465946e5e",
+    "Rose leather": "e5a08442f2c57168725a527f51d7a7872c178c1d06533dda5e4b7fae457978d5",
+    "Sable | Down": "02f33c7d622596cb9e823281bcf3eddde355db5a4fc0605452e00fa55c11dee4",
+    "Sable | Guard": "62caab717f4558991d13d604477def5e4dc407c83460642a5590a5b2aa31b190",
+    "Sable | Soft smoke": "3335af6defb46eca93cd9374ec12d45534f1f0399ece96b4dab99ebd413368b5",
+    "Throat": "b274ea502a1088558d533bbb445bfb1aa73fafd88947f820368faaf13806f3af",
+    "Tongue pink": "3414b53b20d6f0786db22d2dbf466a97c01dc3ba75e25ba4dd4146871b83701a",
+    "Velvet": "e843b9e0362322794e37f7b4e9cd6476f690f0e3d618df927f1fb77e0312c68f",
+    "Whiskers": "cddb7d38a93b921ac4080ed833bf088482a4cf7b1aa1edefc91e69f3179180f8"
+  },
+  "slots": {
+    "Pepper | Skin": [
+      "Velvet",
+      "Blue black guard hairs",
+      "Lip velvet",
+      "Mouth lining",
+      "Throat"
+    ],
+    "Pepper | Brushed fur": [
+      "Sable | Guard"
+    ],
+    "Pepper | Face coat": [
+      "Sable | Soft smoke",
+      "Sable | Down",
+      "Sable | Guard"
+    ],
+    "Pepper | Paw coat": [
+      "Sable | Down",
+      "Sable | Guard"
+    ],
+    "Pepper | Undercoat": [
+      "Sable | Down"
+    ]
+  },
+  "controls": {
+    "Muscle tone": 1.0
+  },
+  "stroll": "4228486e9022aadcccae3234cc9c19f42af0bf1a60cd2597083dbfbb4e294d3a",
+  "bones": [
+    "Root",
+    "Spine",
+    "Pelvis",
+    "Thigh.R",
+    "Shin.R",
+    "Thigh.L",
+    "Shin.L",
+    "Tail.00",
+    "Tail.01",
+    "Tail.02",
+    "Tail.03",
+    "Tail.04",
+    "Tail.05",
+    "Tail.06",
+    "Tail.07",
+    "Chest",
+    "Neck",
+    "Head",
+    "Ear.R",
+    "Ear.L",
+    "Jaw",
+    "Tongue",
+    "Lip.L",
+    "Lip.R",
+    "Shoulder.R",
+    "Arm.R",
+    "Forearm.R",
+    "Shoulder.L",
+    "Arm.L",
+    "Forearm.L",
+    "Front.R",
+    "Front toe 1.R",
+    "Front toe 2.R",
+    "Front toe 3.R",
+    "Front toe 4.R",
+    "Carpus.R",
+    "Wrist.R",
+    "Back.R",
+    "Hock.R",
+    "Heel.R",
+    "Back toe 1.R",
+    "Back toe 2.R",
+    "Back toe 3.R",
+    "Back toe 4.R",
+    "Front.L",
+    "Front toe 1.L",
+    "Front toe 2.L",
+    "Front toe 3.L",
+    "Front toe 4.L",
+    "Carpus.L",
+    "Wrist.L",
+    "Back.L",
+    "Hock.L",
+    "Heel.L",
+    "Back toe 1.L",
+    "Back toe 2.L",
+    "Back toe 3.L",
+    "Back toe 4.L"
+  ],
+  "rest": "8bc1c791f4a3cca4191426d35ce1e9913f20777a8b4c90158a10f67d819e8c58",
+  "topology": "abaa399fd1790a5770f7f9054843385f4827c7d2acc7fdb32d7020dda052c6a8",
+  "grooms": {
+    "Pepper | Brushed fur": [
+      196877,
+      "d9756043c3704e53eaaabc593f117765820f13bb377b5783ed02108cb7f42eb0",
+      [
+        "Bind fur to skin triangles"
+      ],
+      false
+    ],
+    "Pepper | Face coat": [
+      103000,
+      "e0c662416ab44f5321f53bfd550b861e3746810cb7dae592c152dacb50d4e3ab",
+      [
+        "Bind fur to skin triangles"
+      ],
+      false
+    ],
+    "Pepper | Paw coat": [
+      175000,
+      "de0269924891263e9f0d3639b556a8d26ae91798860d4a032dcf14e22d778eb3",
+      [
+        "Bind fur to skin triangles"
+      ],
+      false
+    ],
+    "Pepper | Undercoat": [
+      444609,
+      "eb2c798dabc1fb027db87341da5c6d19beacf297ca203a38949d8d3ade4448b4",
+      [
+        "Bind fur to skin triangles"
+      ],
+      false
+    ]
+  },
+  "libraries": [],
+  "production": {
+    "timing": [
+      1,
+      96,
+      24,
+      1.0,
+      1440,
+      1152,
+      100
+    ],
+    "cuts": [],
+    "NLA": [
+      [
+        "Face | Meow",
+        "Face | Meow",
+        1.0,
+        33.0,
+        "REPLACE",
+        0.0
+      ]
+    ],
+    "lights": {
+      "Key | Warm": [
+        "AREA",
+        720.0,
+        [
+          1.0,
+          0.8270000219345093,
+          0.6800000071525574
+        ]
+      ],
+      "Fill | Cool": [
+        "AREA",
+        300.0,
+        [
+          0.7900000214576721,
+          0.8650000095367432,
+          1.0
+        ]
+      ],
+      "Rim | Coat": [
+        "AREA",
+        870.0,
+        [
+          0.8600000143051147,
+          0.9169999957084656,
+          1.0
+        ]
+      ],
+      "Bounce | Paws": [
+        "AREA",
+        58.0,
+        [
+          0.9100000262260437,
+          0.8259999752044678,
+          0.7599999904632568
+        ]
+      ]
+    },
+    "travel": false,
+    "world": "Studio"
+  },
+  "bake": {
+    "samples": "25cbc77a5a71f255166a937533322a11801dff922a3166347f861edd48e67e92",
+    "layers": "f7a4037c9588598c97283d680d55f67286dd44e037964dc15537a6aa2b05d7e3",
+    "inputs": "6162f5343e88f5058570598e8a21d8522d1197cd22005711e4770ac2c32f8b7d",
+    "bank": "Bake Body e8c161bbc074",
+    "manifest": "64ea50b94934402fd7e3c715379bacb2eccc48a3736d6a570c88cf0419e5cab0",
+    "digest": "e8c161bbc074d7e338040ecc9ec93d6c0bb81e99d631c67e9b8980a5d3256d41",
+    "source": "194044a4fb55abbb857881048da860ffe82557c41a7bb3134ceab02f0c32c813",
+    "texts": {
+      "Tissue / antebrachium.py": "393e8a12174da8b2dfe00ed39aa0bac1a648a38d8a72d6de340d43c28bc8c826",
+      "Tissue / axial.py": "92a20c9c9ea396c791260d9a7867427f367ea0865deaf043ea4d1a88ac793163",
+      "Tissue / bake.py": "d4c65474058b3b0bb76dc36ef85ccbebc56fd335555dadffcab4480b9c869a74",
+      "Tissue / bake_example.py": "df223d8a36a968fcf765baf659a0b56a5012e5694e96c0e697d4559298b9b139",
+      "Tissue / bind.py": "fcd586e00f02e4c72615baf4661541e43ed07c88eb0bab31af3b0719e66d1daf",
+      "Tissue / blocks.py": "50abc2bc8ae150f834adb26fb50fe7059bc5995cbed389553056a3d156cabbe0",
+      "Tissue / body.py": "a257a6950642d275c403c0106200e40b533db138af702bbe20df1b559fdd5f39",
+      "Tissue / bones.py": "7a5bb28460d120f42767a6dec97d1e405b061b79fa3fd303e376b2a990e200ac",
+      "Tissue / check_contact.py": "d3d0a3fe16e5a63588680f5fa1d431a0c1f3bed0508d4948d6efd1142e3e5ab3",
+      "Tissue / check_solid.py": "f56922b32ecdd6addfc11848e81d80344b7310f65824c713cd8f7461a702b842",
+      "Tissue / check_tendon.py": "191061eb365e3096035cd8b1e22cf93dafa54cdb79e05612f07f126a355c907a",
+      "Tissue / compare.py": "7edcf2b57fdfc46f867d9c491bdcedc008f8b360c0a2177638e6e9fa817a9b2f",
+      "Tissue / conditioning.py": "15886cbaad56a3692a6194fb433ea75f3d7712d621801922b896cd3f352a2c64",
+      "Tissue / contact.py": "c11882c84d45cab888d2a02e8465772d365d1da75aff71bb842546ed7eb0aa95",
+      "Tissue / coupling.py": "d0b232a46b94a8214125a34cc691dc65c983619b58917f75675e52694d9573a4",
+      "Tissue / cycle.py": "0b0b46523fddcbdea9f984ce73aa5b0ae702fbc351c197d392323cba5128ce39",
+      "Tissue / extension.py": "774bf3f69c410f684acf7e150343d615c68afe35ba31876e2625ccfff04f345d",
+      "Tissue / fascia.py": "53ccef69f6ee49d45fc2119423a7830e0ffae4ffd683c198adeb3536a8d4d6ff",
+      "Tissue / fixture.py": "f5a49a4bf07147f14d55bcd6d52976f75e2008dd0a847fefa58e2c0344954eef",
+      "Tissue / forelegs.py": "7ce06f738ae6534b6c15587d9775d92bededd2016d88d902ac9345d02b30c6cb",
+      "Tissue / hindlegs.py": "a5fb2f41cf8edef0138bc032ad7120a9088f5648f7caf8e0d04a333d4a6d69a0",
+      "Tissue / job.py": "2f48d4aab22bf31d1c2dd7655a9b903b93864dcf642fad7a15c1ebd17dc0c535",
+      "Tissue / junction.py": "94b9e5211bee40219df3e94d930d3dc2b4949edcba2a5c2a4e1ecc4df47a1b8a",
+      "Tissue / library.py": "10de158468593430f0331873a0141d0ded9029ffb423f2b23a544379425fcc1c",
+      "Tissue / motion.py": "0c6d51a035c4fe9997920f1cf04ed660407a302c17246127eb4425e46bbfb851",
+      "Tissue / pair.py": "bcc2f4e596b3b8dc9566f3ae59586dbe5b9acdf6fae63f1e477c93618d37c7d2",
+      "Tissue / pelvis.py": "39909ef3785faa22cf415536beb8b5c1836c3a9427aebddbb8641147fa37636b",
+      "Tissue / poses.py": "54f98e76f818bac6c6f5a865a3a3b69a9bb9f013612fd3ada7dad51320da58d5",
+      "Tissue / pressure.py": "b97966f52429f75ca482b9499d01db63b962de54d6c25286e09c03abf6c3b1df",
+      "Tissue / reconstruct.py": "8b850da81a672608b92eb82b962ab8afc395b1de36731519b7fd56b2058c7c96",
+      "Tissue / right_bones.py": "681e624d091ca742520ed2811a65ecbef5c03c693fe21ebb72912fcefdf33193",
+      "Tissue / separate.py": "614743e80e22211fef86257cdb1b5d8474de3752ded8eea465d4169e7c5aa27f",
+      "Tissue / shoulder.py": "4a110e5ba09d5bd1103ea92d3a6f2da4e9ca78f029194fedd9b12eeea5b618b4",
+      "Tissue / skin.py": "434ff6c39c473c7dbe0544d5877be7f3f33a0143f3e66797fd54a3ea1f011247",
+      "Tissue / solid.py": "6bbafed780a608389f5e8bf86d7f8507e7bd69775806ed01b708f2c31a6fc048",
+      "Tissue / stride.py": "afbf18739b049422d22d97f0e13e498b8693f24b1b32fb2bdc11317afa437f0f",
+      "Tissue / thigh.py": "30eadb36b8ece2957bb4ecaf9198700388f2a0c302ee41d7802aa8fa640fd56a",
+      "Tissue / trunk.py": "148d5e75c8a9bbf64ded8d267e09edb06f3c77d6360a729379748fa930bbec4a",
+      "Tissue Rebuild": "76eec423a8b56dacc54863b2975204a185ed073041bb5b5e8a90db23ce1132d9",
+      "Tissue Restore": "7a45ba184ccd4ad588362cf5021d24112f7192b0a551b9fdc9c8a2b1b304f207"
+    },
+    "geometry": [
+      "f823c4281a08af421dc7465046f6caf5b6ef8cec9ed446e263db8da1a0abfbaa",
+      "88ccfbfc5685a115062ccbbeb54273f24af59b0deb1fd1ea30dcbf058ea97e04"
+    ],
+    "rigids": {
+      "Support | Bend plane.L": "EMPTY",
+      "Support | Elbow.L": "EMPTY",
+      "Support | ribs": "MESH",
+      "Support | blade.L": "MESH",
+      "Support | humerus.L": "MESH",
+      "Support | ulna.L": "MESH",
+      "Support | radius.L": "MESH",
+      "Support | Bend plane.R": "EMPTY",
+      "Support | Elbow.R": "EMPTY",
+      "Support | blade.R": "MESH",
+      "Support | humerus.R": "MESH",
+      "Support | ulna.R": "MESH",
+      "Support | radius.R": "MESH",
+      "Support | Stifle plane.L": "EMPTY",
+      "Support | Knee.L": "EMPTY",
+      "Support | Stifle plane.R": "EMPTY",
+      "Support | Knee.R": "EMPTY",
+      "Support | pelvis": "MESH",
+      "Support | femur.L": "MESH",
+      "Support | tibia.L": "MESH",
+      "Support | fibula.L": "MESH",
+      "Support | hock.L": "MESH",
+      "Support | femur.R": "MESH",
+      "Support | tibia.R": "MESH",
+      "Support | fibula.R": "MESH",
+      "Support | hock.R": "MESH",
+      "Support | Frame Chest": "EMPTY",
+      "Support | Lumbar.1 base": "EMPTY",
+      "Support | Frame Pelvis": "EMPTY",
+      "Support | Lumbar.1 end": "EMPTY",
+      "Support | Lumbar.1 base axis": "EMPTY",
+      "Support | Lumbar.1 end axis": "EMPTY",
+      "Support | Lumbar.1 up": "EMPTY",
+      "Support | Lumbar.1": "MESH",
+      "Support | Lumbar.2 up": "EMPTY",
+      "Support | Lumbar.2": "MESH",
+      "Support | Lumbar.3 up": "EMPTY",
+      "Support | Lumbar.3": "MESH",
+      "Support | Cervical.1 base": "EMPTY",
+      "Support | Frame Neck": "EMPTY",
+      "Support | Cervical.1 end": "EMPTY",
+      "Support | Cervical.1 base axis": "EMPTY",
+      "Support | Cervical.1 end axis": "EMPTY",
+      "Support | Cervical.1 up": "EMPTY",
+      "Support | Cervical.1": "MESH",
+      "Support | Cervical.2 up": "EMPTY",
+      "Support | Cervical.2": "MESH",
+      "Support | Cervical.3 up": "EMPTY",
+      "Support | Cervical.3": "MESH",
+      "Support | Cervical.4 up": "EMPTY",
+      "Support | Cervical.4": "MESH"
+    },
+    "reference": "4228486e9022aadcccae3234cc9c19f42af0bf1a60cd2597083dbfbb4e294d3a",
+    "map": "0b847c96e2be66bed467d172c684ea8253bd48f0bfd8c7749924a2920526a76c"
+  },
+  "motion": {
+    "1": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rig": "55303a32ed2dba43ab0bff2cd46227efc3c8d5d7d916c71bd6c8da878a27ccd9",
+      "skin": "fde43b8a7f665878a979020debaf74346c9366048f8601ff182da32bbd9a1608",
+      "valid": 1.0,
+      "tissue": "d2d08672a0172820054d4e94062b8917a219e7470888914915e989d0224d0cf7",
+      "driving": "e74e772402b89ad8be4fb7d3ec43c226d5b4743ac17d4477c64a73f6a6697fcc",
+      "error_BU": 0.0
+    },
+    "27": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -1.7380000352859497,
+        0.0
+      ],
+      "rig": "41e961a8165e3dcc9d4ad47d4b2826b25ec39255d08172227948f1cbd4c05ea2",
+      "skin": "156e53a37e6f76e19578885999058c109265c6982d375193ed81588bb0e0ac5a",
+      "valid": 1.0,
+      "tissue": "ff58494f46b0ba7d0ad84f5383cba80eece9b054a2d6e51f62eb2097b99a7f49",
+      "driving": "4c7308079abd573795de894706518d35c06591ea6c3f39735226e1867c93abfa",
+      "error_BU": 1.1920928955078125e-07
+    },
+    "34": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -2.205923080444336,
+        0.0
+      ],
+      "rig": "a04276f51b25d8d25d1eaeff1f19a4bfeba8eac29c95da2f8a0308021cb0c430",
+      "skin": "209a89aeaeb1cb30ec1f82cdf249b1b6355304d4d895daf209493df069311067",
+      "valid": 1.0,
+      "tissue": "bb0b44fed5f6b585a8e42ad6500d069fcc6750c3a0832c6125d3bc7586644acb",
+      "driving": "f5a340d496bb9137ddb08c6388c18bd3d625635a49afeaffe713e8b32178590d",
+      "error_BU": 0.0
+    },
+    "37": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -2.406461477279663,
+        0.0
+      ],
+      "rig": "73bc3f09adbd0f399640116f6729f4373d226d706ce6a869e6e08f6a7b440226",
+      "skin": "5dba30ae5ef4809b3237aea58175e017f14ce49c101ea45a4c486b0b28c8b449",
+      "valid": 1.0,
+      "tissue": "ab9bed4e16fed882cf9659d1a1ca54ce590f719e14bebc517b3b6403df7d6060",
+      "driving": "728ba85f0794f4812b6736aca2ede90263adc293325ada6f86e3730017be38ae",
+      "error_BU": 2.384185791015625e-07
+    },
+    "37.125": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -2.4148173332214355,
+        0.0
+      ],
+      "rig": "395b910693ae8824d0c5e3080170989c50c4998c316983d0e006dc81c06b0cff",
+      "skin": "05b7b90ff0faf85d6a674ba13a5f3256babc7a38971e37b82335b04f70d514b8",
+      "valid": 1.0,
+      "tissue": "aa5feff0cb4e7c95eb78e53ce655bd2a73600bb876611cbd6995e2a06b288944",
+      "driving": "085e7c3b42bdc9374e86de8a75b32d1efe859069a75a75746ef493803fa7e8c3",
+      "error_BU": 2.384185791015625e-07
+    },
+    "40.75": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -2.657134532928467,
+        0.0
+      ],
+      "rig": "577323047c3ac729050458b89d88b6c8ce5ed840d7655e7f86f392ac821d462a",
+      "skin": "0dd2656a278b2f3b5a42089db455bca19996cc2161d9eb37e2b6c9fbaeeeb246",
+      "valid": 1.0,
+      "tissue": "b9e920beef34e8f2e6187b1041def61c45e22468666dd3974bced7f236569027",
+      "driving": "b676b63e955208ffc0cb6fd9fc89efbe31eef5ea928fb4be524ed4b2ae67f8be",
+      "error_BU": 2.384185791015625e-07
+    },
+    "43": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -2.8075385093688965,
+        0.0
+      ],
+      "rig": "142143d8af211e0ee978a814fe2db698662358861f4b50bbfdfb6b8f9cd6d7a9",
+      "skin": "f7430ffe362417a642f95ccb4d10f9ef9b18538b0d88de55bc688a121e1f2e17",
+      "valid": 1.0,
+      "tissue": "27b8ea2f36dff8a3d84912cb4d82f53d3994a6ad55b16d16546fff33c633ccae",
+      "driving": "f942d41edabae72bd56b48b5cfa8d01abf3360a82da256ecd32e1b78000438f6",
+      "error_BU": 2.384185791015625e-07
+    },
+    "59": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -3.8770768642425537,
+        0.0
+      ],
+      "rig": "7c03c5d63aaabd145cda8a3931fe91ebf5c3b63baac78ebeb40fa6f590b55021",
+      "skin": "f3420758b33755d50a2015a6f54dee6c584b23f7a8339b967b95ba9a9ba6a00f",
+      "valid": 1.0,
+      "tissue": "47ffd9359b9d9acc27da93abc44464196456475097fdf507c9a9cd37850a1e7d",
+      "driving": "ef64bea3168209fb73d0a20efcc8b08a41c4036a7229265ba28a2f61f9b8c48a",
+      "error_BU": 2.384185791015625e-07
+    },
+    "80": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -5.280846118927002,
+        0.0
+      ],
+      "rig": "37385dfb072e68c99516c21f4358d64899a72ebc478bf7869805ead75ae55243",
+      "skin": "03b41ff8e4843274a6ff48dccc53fbdea81b94e6ff0eb8f151d666337747aec8",
+      "valid": 1.0,
+      "tissue": "e4335161789207974346d54b2ef510b0d44a373478436e6f5def421018d93943",
+      "driving": "467f6f6b6d1871a75f1e079899514932babcb6596975a0c359c47bfbfd2e8768",
+      "error_BU": 4.76837158203125e-07
+    },
+    "81": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -5.347692489624023,
+        0.0
+      ],
+      "rig": "e47e819a6d69dbf12ffa36bbfb5c243f2352c0a804b162bff5c53f584efc2597",
+      "skin": "5a908c6bdc66fcee1b38b9cef2303a628ae400b567ad69e4c87982a0b04ecba6",
+      "valid": 1.0,
+      "tissue": "4d63f4e9ffee336e22f41fd382e15e9079e9869c0d0f97577b23a913b1bc1de4",
+      "driving": "41772131bad214fcb0f99e32f8ea46273f8b0979e51d855e594e79052c7f9098",
+      "error_BU": 0.0
+    },
+    "96": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -6.350384712219238,
+        0.0
+      ],
+      "rig": "c6e0ed2981887b791d1f051825628edb7b4f0b96037146fc869a38d326f3f1e8",
+      "skin": "4614edfa5965506369797756f90228bf33ecd563365ca5beacb51a38244f20e1",
+      "valid": 1.0,
+      "tissue": "6c09006df4a6140508b029ccb5cabbd1e34c55eb974311d117096981985320e0",
+      "driving": "a10780b917a7a6338333eeb4dfb1b1353a2d64f45807e568215a36b0c9bc7399",
+      "error_BU": 0.0
+    },
+    "97": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -6.417230606079102,
+        0.0
+      ],
+      "rig": "949c6483eb07e6450c0696c73b4d333bf45f5c854dc8449a2fb644d19984c9e7",
+      "skin": "d00a4d675bcb9f7cff09a898156af528bc62f4a27ec9465e124049a63813a2c0",
+      "valid": 1.0,
+      "tissue": "0ecd5b7b63fe35491f760c3a1c1e629baa9e3b25c9e068342d88004bf13d138b",
+      "driving": "073e030f2f10d16d5250b12d65e64304277e07733dcfba86944a32533899f43c",
+      "error_BU": 4.76837158203125e-07
+    },
+    "128": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -8.489461898803711,
+        0.0
+      ],
+      "rig": "9a6a838a3eb0ec9a661414efe4eb6a5b57cc052a59c90cdd527cd9263269fa50",
+      "skin": "03df417bbdf634c0bb70208d65e049e9d2f97e30863ab9c8a95a3a953d388b28",
+      "valid": 1.0,
+      "tissue": "40464ac40e270af8e0b5de2715b681d8b99ea52fad1b159852cdf01b1e7dba8c",
+      "driving": "e0cfe3cada499679af97249ac2713faefce97e7c0718f564a473952496f4188b",
+      "error_BU": 0.0
+    },
+    "129": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -8.556307792663574,
+        0.0
+      ],
+      "rig": "c1beb2a284a9933c5505af856533281d15ee6f57d4e116b2131e0d3d5acb02f4",
+      "skin": "b2051f48363cb8ea6b95b866e7b1811bd4ed03a3514c65f4ecb1782ad9e322f5",
+      "valid": 1.0,
+      "tissue": "e8d2d88ca2e65f1357887e29837bfc1185077e905f613680323093d4558b230a",
+      "driving": "9a97f08afd29d99dbf4d77cbe6c5bb164b3ab59b3403def51c88690d5f3bd367",
+      "error_BU": 9.5367431640625e-07
+    },
+    "192": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -12.76761531829834,
+        0.0
+      ],
+      "rig": "4f04c3d32ae181d3bcf5a811dcc06e42be71d406ee55e553efdc5910b69f4081",
+      "skin": "83dade2958d87674aa9d2634babbfd53130ea9ca7b744fc72ae44ec71ad712ef",
+      "valid": 1.0,
+      "tissue": "511d4c87270de685ac596b03f6f200b472ef876c8de7a9fd7a39fe49492f94ad",
+      "driving": "0ea3808ce4eef492a02b3fa5bc8acea6ff4fa089df88c1aa211385ad29d19b5c",
+      "error_BU": 9.5367431640625e-07
+    },
+    "193": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -12.834461212158203,
+        0.0
+      ],
+      "rig": "149aa490f34002153b101ac7edeeb5dbf5f79b79c9d5bc649dfdafd88b33a280",
+      "skin": "7ac61045e9aa0d3f0ba2f2e01c4931ba954c68f5641a28f9359c383d953d2e30",
+      "valid": 1.0,
+      "tissue": "02d191e2f93fdf9a23b5fcb6a0e3431db94b35faae9fc5946790f2fadc89b7a5",
+      "driving": "b5f940a0f7b86f11a524ad002ca089c46b4943ab025d79615afbde377a27babe",
+      "error_BU": 0.0
+    },
+    "210": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -13.970846176147461,
+        0.0
+      ],
+      "rig": "fbe7fec8739264ae716835bb068b9aae4093adbe9da05bdc304c6fc81d2212c4",
+      "skin": "a3cccc7f5146a596a84b75c53116315b47482ff055482ed19bf5b3186c0a4b82",
+      "valid": 1.0,
+      "tissue": "560d37abba091626c90967ca9892d6be799560318eb5df17ebac4688d4fabc6d",
+      "driving": "eae2256ce17b5815da933424ae85591ebacf22423fc77680cb12d9425a636ee7",
+      "error_BU": 0.0
+    },
+    "218": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -14.505615234375,
+        0.0
+      ],
+      "rig": "9891d1fd562218435495acb615d96b6493b6c6d68d282c04298d3dca624ecb59",
+      "skin": "4e88d8598ae1e37649e6c55e622e27032d3fd4d974ad17aa935c38d2672ae1a6",
+      "valid": 1.0,
+      "tissue": "18476c864a4225596e6b0f3963b6f86fb4ad7c06c88e283fb269de2bfdd7a236",
+      "driving": "dd730e2b2772cb295564ab9613fbcb3584954d668ebd235d318365c414d82f90",
+      "error_BU": 9.5367431640625e-07
+    },
+    "226": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -15.040384292602539,
+        0.0
+      ],
+      "rig": "6417372d6e236774067724d8896a21e17018ff417f5a91653b66872a2d7f9193",
+      "skin": "cf7bd580f706d3ec9cf98ecc4a33252da9203e1c43481a65b68b53ad8894639e",
+      "valid": 1.0,
+      "tissue": "e77817c6300b38a7154b4cb081bce15cdd11a54b623aced24cbfcea8e47d243f",
+      "driving": "6d99a87d48e904ce63e92a71901a2847a829cf9de9633e44049ae026f5e1730a",
+      "error_BU": 9.5367431640625e-07
+    },
+    "242": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -16.109922409057617,
+        0.0
+      ],
+      "rig": "8b73f6a9d94b7a77ba4e2472c207c2ecf8b406e18121de62c6786f885589157b",
+      "skin": "2e04c0cb0ca65728d7739d8710b9bd9b1c310c81054e97f5020387c4d8206aa6",
+      "valid": 1.0,
+      "tissue": "06c24f668821be3945b765f4f42e41d671f139cd6a15cbb5d27525666aa05680",
+      "driving": "66a86b7b0b45192268abdc84d05015249debc313210f02aecab03977f185fe2e",
+      "error_BU": 1.9073486328125e-06
+    },
+    "258": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -17.179462432861328,
+        0.0
+      ],
+      "rig": "846265853e4b817f401f2c9778a77bb59b1ae701795061dfb2257004b1bda85b",
+      "skin": "43a883f801259af334ac991accd48d3db06b71d3b25bfdf52d19a7f758ec83cc",
+      "valid": 1.0,
+      "tissue": "57126301a701b71bd4f42b92cd1c500bc9f4655fe5dbc33c2211bcb27e2460ce",
+      "driving": "86cccab36622576844971353d62dd7a005d0f65b5d2db0f5625496faf096b0f4",
+      "error_BU": 0.0
+    },
+    "259": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -17.246307373046875,
+        0.0
+      ],
+      "rig": "9f6e775b1205262cf235ad37c9449043cad5add36333b4c1a19d34f15e32b10f",
+      "skin": "3e68477a4882a24bb65b94c33b0daed62ca8fd2e2a27083a9577a144690ace5e",
+      "valid": 1.0,
+      "tissue": "293509f90a1b445382f20b43de59c2f3701e72dd3ca7b32996981d869d116302",
+      "driving": "4026848e6ec7cc37fbdcc6cd650bd7706ee943b2fa909818b36fff38282b03c4",
+      "error_BU": 0.0
+    },
+    "288": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -19.184846878051758,
+        0.0
+      ],
+      "rig": "f6fff744a9dba879547461f31e5dc8f0aae630f8f2ae69881259d62f65ad6788",
+      "skin": "0565d578262d5f6eafde0b486b5188a40e2a51de6f4af3ec59f498174dcc75c4",
+      "valid": 1.0,
+      "tissue": "66576f87e748ed8ca5755c7b2aab75afc5fae6e6aead61910b7f4c97583c0878",
+      "driving": "d3826b78085aabf9269126a9eaa42ca3ebf4da87745bd1779ebdb4243cb41748",
+      "error_BU": 1.9073486328125e-06
+    },
+    "289": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -19.251691818237305,
+        0.0
+      ],
+      "rig": "3ccd2817fda1d667a04cf47c0963c494eeb7a829fa172ea0155dc7ede11d4313",
+      "skin": "db2985e3c4b0fa86f1e5cf68222e72d88c71dcb4963d9a650da2478953eafce3",
+      "valid": 1.0,
+      "tissue": "9c024cdace3ba5c5d85d4abb4ddaca08521134205e4457b054d7d7e1ee18cde5",
+      "driving": "00a504d1919f26b7b8c25bb30543d3a7eeb23b1d88f679ad6b990a2da7942b7c",
+      "error_BU": 1.9073486328125e-06
+    },
+    "320": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -21.323923110961914,
+        0.0
+      ],
+      "rig": "83ae00eb1523363e42032e583fb3a4a7a56d9cb9a757b6fb3dcac70af01fd019",
+      "skin": "ddc4402b298725f83b80df61626a3421bf3ab714a1d2a220181bbdea0eed9c2b",
+      "valid": 1.0,
+      "tissue": "a1903cd1f2da9dc6e9c9e3f6f8d97e7c07d44a6758ef1fd6fd7f7890198eaab4",
+      "driving": "bfde9a886f86bec65a4a90e328cf368578d5fc744dace6bba8090cf5824c4dc2",
+      "error_BU": 1.9073486328125e-06
+    },
+    "359": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -23.930923461914062,
+        0.0
+      ],
+      "rig": "5bf4341ce15df62e0b2a1ebd5d6c5c56c09e8beb54ee798cb17e716f7581de98",
+      "skin": "161b85426ef49c1396c94c0457a16e24f0f6afb5c6366a01370338e7ef1bfde6",
+      "valid": 1.0,
+      "tissue": "874a0038696e92eca08ccf5b58d49494b626efafc541b3c37c7256cf3fdffa74",
+      "driving": "e5b6134f53874f01b3d21110d11d501a96d481d1952957a4ab588acdc14b2aa3",
+      "error_BU": 0.0
+    },
+    "360": {
+      "camera": "Camera | Stroll",
+      "studio": "d89ad4e66a08dc5256122ec85dc78aa1e4686b9e84875452f187a1c460d839a5",
+      "lenses": "7706e16cc57901eea63f7f1ada8beb14a056da449f3454eb9f1b440354b77bfa",
+      "root": [
+        0.0,
+        -23.99776840209961,
+        0.0
+      ],
+      "rig": "05395ea8bbbabcc4fbd0cc3783027cc0f63903ae611e4daa0eb8b52629181506",
+      "skin": "7fc525d46a7a956a9a7084e69e2db9b6a02d003021398deac915ebac8cc94819",
+      "valid": 1.0,
+      "tissue": "9fafde3a2a26342b86a9d3e871ec59e8f8360463593536e975d4400f9a431755",
+      "driving": "1e3f53ed01ec5e717709c934fdbbee112e69aaf7426af0df94cab3dead513fdc",
+      "error_BU": 0.0
+    }
+  }
+}

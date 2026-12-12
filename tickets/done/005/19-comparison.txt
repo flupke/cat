@@ -1,0 +1,34 @@
+Rig, action, geometry, groom bindings, slots and materials match
+Baked sample, source and payload hashes match e8c161bbc074d7e338040ecc9ec93d6c0bb81e99d631c67e9b8980a5d3256d41
+Studio, lighting, NLA and markers match [[1, '01 | In stride', '01 | In stride'], [81, '02 | Velvet feet', '02 | Velvet feet'], [129, '03 | Tail to ears', '03 | Tail to ears'], [193, '04 | Hello', '04 | Hello'], [259, '05 | Pepper', '05 | Pepper']]
+1 01 | In stride 0.0 all skin identical
+Rig differences from character 27 ['Lip.L', 'Lip.R']
+27 01 | In stride 1.1920928955078125e-07 face motion
+34 01 | In stride 0.0 all skin identical
+37 01 | In stride 2.384185791015625e-07 all skin identical
+37.125 01 | In stride 2.384185791015625e-07 all skin identical
+40.75 01 | In stride 2.384185791015625e-07 all skin identical
+43 01 | In stride 2.384185791015625e-07 all skin identical
+59 01 | In stride 2.384185791015625e-07 all skin identical
+80 01 | In stride 4.76837158203125e-07 all skin identical
+81 02 | Velvet feet 0.0 all skin identical
+96 02 | Velvet feet 0.0 all skin identical
+97 02 | Velvet feet 4.76837158203125e-07 all skin identical
+128 02 | Velvet feet 0.0 all skin identical
+129 03 | Tail to ears 9.5367431640625e-07 all skin identical
+192 03 | Tail to ears 9.5367431640625e-07 all skin identical
+193 04 | Hello 0.0 all skin identical
+210 04 | Hello 0.0 all skin identical
+Rig differences from character 218 ['Jaw', 'Tongue', 'Lip.L', 'Lip.R']
+218 04 | Hello 9.5367431640625e-07 face motion
+Rig differences from character 226 ['Jaw', 'Tongue', 'Lip.L', 'Lip.R']
+226 04 | Hello 9.5367431640625e-07 face motion
+242 04 | Hello 1.9073486328125e-06 all skin identical
+258 04 | Hello 0.0 all skin identical
+259 05 | Pepper 0.0 all skin identical
+288 05 | Pepper 1.9073486328125e-06 all skin identical
+289 05 | Pepper 1.9073486328125e-06 all skin identical
+320 05 | Pepper 1.9073486328125e-06 all skin identical
+359 05 | Pepper 0.0 all skin identical
+360 05 | Pepper 0.0 all skin identical
+27 samples with active playback and no invalid drivers

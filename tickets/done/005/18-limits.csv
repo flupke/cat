@@ -1,0 +1,72 @@
+case,metric,samples,frame,location,worst,test,bound,result
+Stroll,activation_min,385,8.0,,0.03,min,0.0,pass
+Stroll,activation_max,385,4.0,,0.66,max,1.0,pass
+Stroll,activation_error,385,1.0,,0.0,abs,1e-12,pass
+Stroll,activation_error,384,1.125,,0.0,abs,1e-12,pass
+Stroll,transform_error,385,1.0,,0.0,abs,1e-12,pass
+Stroll,transform_error,384,1.125,,0.0,abs,1e-12,pass
+Stroll,velocity_error,385,7.5,,2.220446049250313e-16,abs,1e-10,pass
+Stroll,volume_crosscheck,385,55.75,,5.773159728050814e-15,abs,1e-10,pass
+Stroll,dJ,385,64.75,,1.567634910770721e-13,abs,1e-10,pass
+Stroll,dWhole,385,74.5,,1.7763568394002505e-15,abs,1e-10,pass
+Stroll,dFibres,385,56.5,,6.683542608243442e-14,abs,1e-10,pass
+Stroll,anchor,385,36.5,Teres major.L humerus.L 39,5.087681048627601e-16,abs,1e-06,pass
+Stroll,anchor,816,46.875,Triceps long.L ulna.L,0.0004482683726122664,abs,0.0005,pass
+Stroll,local,384,24.884489525948947,Triceps lateral.R 128,-0.04767946668244394,abs,0.07,pass
+Stroll,whole,384,6.875150428865428,Gastrocnemius.L,-0.0009743844937853963,abs,0.001,pass
+Stroll,fibre,385,32.0,Pectorals.R,2.1173400771113036,abs,2.2,pass
+Stroll,tendon,385,80.0,Pectorals.L,1.0284034198574363,abs,1.06,pass
+Stroll,residual_N,385,6.25,armR,9.951051555207382e-06,abs,1e-05,pass
+Stroll,depth,385,1.0,,0.0,abs,0.0,pass
+Stroll,hits,770,1.125,,0.0,abs,0.0,pass
+Stroll,contained,770,1.125,,0.0,abs,0.0,pass
+Stroll,ee_alert,770,1.125,,0.0,abs,0.0,pass
+Stroll,vf_alert,770,1.125,,0.0,abs,0.0,pass
+Stroll,self_skin,816,1.0,,0.0,abs,0.0,pass
+Stroll,self_fat,816,1.0,,0.0,abs,0.0,pass
+Stroll,touch,816,1.0,,0.0,abs,0.0,pass
+Stroll,inner_hits,816,1.0,,0.0,abs,0.0,pass
+Stroll,outer_hits,816,1.0,,0.0,abs,0.0,pass
+Stroll,jac,816,20.75,10884,1.758894916654344e-07,min,1e-20,pass
+Stroll,drift,816,4.125,,-0.00010165067545886419,abs,0.0005,pass
+Stroll,thin,816,92.75,,0.0011984022380404518,min,1e-20,pass
+Stroll,inner_gap_to_node,816,82.5,Biceps femoris.L 8385/8404/8403,7.030379947536858e-06,min,1e-20,pass
+Stroll,min_sheet,1536,20.625,armR 41171/41178/41170,0.4562636229749543,min,0.45,pass
+Stroll,max_sheet,1536,6.0,armL 36788/36800/36798,2.056202363848997,max,2.2,pass
+Stroll,lower_bound,1536,20.5,armR,0.45616056424274243,min,0.45,pass
+Stroll,upper_bound,1536,5.75,armL,2.056202363848997,max,2.2,pass
+Stroll,active,5,1.0,97.0,0.0,abs,0.00025,pass
+Stroll,unowned,5,1.0,97.0,0.0,abs,0.00025,pass
+Stroll,pose,5,1.0,97.0,0.0,abs,1e-12,pass
+Stroll,activation,5,96.875,192.875,5.551115123125783e-17,abs,1e-12,pass
+Stroll,positions,1,97.0,,1.1796351261634871e-05,abs,0.0005,pass
+Stroll,skin,1,97.0,,6.312991899903864e-05,abs,0.00025,pass
+Stroll,inner,1,97.0,,1.253573009307729e-05,abs,0.00025,pass
+Stroll,outer,1,97.0,,1.2275662811589427e-05,abs,0.00025,pass
+crouch,da,18,0.0,,0.0,abs,0.0,pass
+crouch,dx,18,0.0,,7.853144296232873e-06,abs,0.0005,pass
+crouch,dj,18,0.0,,3.3809631427585606e-06,abs,0.00025,pass
+crouch,di,18,0.0,,3.6162880211156637e-06,abs,0.00025,pass
+mirror,anchor,18,14.0,,4.965068306494546e-16,abs,1e-06,pass
+reach,mid_anchor,18,14.0,,0.0002935622802488812,abs,0.0005,pass
+crouch,local,18,14.0,Gluteals.L 74,-0.04447346383905859,abs,0.07,pass
+crouch,whole,18,13.25,Deltoids.R,-0.00041176619405380865,abs,0.001,pass
+reach,tendon,18,14.0,,1.032003253786476,abs,1.06,pass
+crouch,fibre,18,18.0,,1.9634987216679658,abs,2.2,pass
+mirror,residual_N,18,13.25,,9.936690496102456e-06,abs,1e-05,pass
+mirror,drift,18,18.0,,-2.6517597784270208e-08,abs,0.0005,pass
+crouch,depth,18,0.0,,0.0,abs,0.0,pass
+crouch,swept_alerts,18,0.0,,0.0,abs,0.0,pass
+crouch,hits,18,0.0,,0.0,abs,0.0,pass
+crouch,contained,18,0.0,,0.0,abs,0.0,pass
+crouch,self_skin,18,0.0,,0.0,abs,0.0,pass
+crouch,self_fat,18,0.0,,0.0,abs,0.0,pass
+crouch,touch,18,0.0,,0.0,abs,0.0,pass
+crouch,inner_hits,18,0.0,,0.0,abs,0.0,pass
+crouch,outer_hits,18,0.0,,0.0,abs,0.0,pass
+crouch,jac,18,32.0,74592,4.7420721357194657e-07,min,1e-20,pass
+crouch,thin,18,32.0,,0.0017941930303976106,min,1e-20,pass
+crouch,inner_gap_to_node,18,13.25,Biceps femoris.R 10151/10150/10147,0.0003011197259183973,min,1e-20,pass
+Stroll,min_jacobian_bound,811,20.6875,,1.758894916654344e-07,min,1e-20,pass
+Stroll,drift_bound,811,4.0625,,0.0001017838922522385,abs,0.0005,pass
+Stroll,alerts,768,82.25,,0.0,abs,0.0,pass

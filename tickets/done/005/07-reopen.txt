@@ -1,0 +1,26 @@
+00:00.212  blend            | Read blend: "/home/flupke/src/astra-games/src/Pepper.blend"
+meta {'action': 'bde60f3cd03a7a15c7d65b23fb378ca183e2afe24ae59595cf48ecaca3fb1420', 'arrays': {'bone:Arm.L': 'b115c1e868162dc67f8cdb2f03ee287b1d114a60b9a8baea8ebb6057cf6cf251', 'bone:Forearm.L': 'a250224d282cac11876e26db7fa6f04c177b31c249c2b036c0f219459caa7487', 'bone:Shoulder.L': '375ffd6946ec9b2b008ebcc4d04271f9f703ccb1c38987dddd46dd18136a9193', 'bone:Wrist.L': 'f97964e831dce18d568333fe5c9462edd883dbf129d9e57e6c7a4c5ec4bfb516', 'frames': '46bb2e7dcd7a30572127c740d8d97ebb80a541a55909d6bf9d50976dca36738e', 'ids': '39d60f4e5cfa67a272d996dd13f94c236ce40629f26c41fc6393f97aa3607bc6', 'input:fraction': 'abc49538950d58aac0c71bdcfdc43f2461a443606c9d91e0b7ef9a94f668c581', 'input:rest': '6b593c60f5856d464b9d25b5aa585c0b4f30b77b1a469f32d314ef7d56bc194e', 'seconds': '210c04f6163901dabf9295ab73bb16154e25e310a2688133b08e5bcc125cf0f7', 'weights': '35ca0242ef28cdfefa392679594ad8753fea771106a43534c304ab68de3b7a4b'}, 'bones': ['Shoulder.L', 'Arm.L', 'Forearm.L', 'Wrist.L'], 'build_seconds': 5.109668898978271, 'digest': '57b645642dd1269328ae536ab28c59efc950728f7ae68aeb24132d303c5705ed', 'fps': 24.0, 'frames': [27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0], 'geometry': ['5443ee4395e6090833951db5aec9dc38e501b3e65774827c4f214dffeb104113', '32c0b7e067e7e6807d79c5d2042f46baf1b8d4d178666fdb44c80eae9e5336c1'], 'guard_count': 277, 'history': True, 'input_bytes': 12039, 'map_bytes': 216, 'metres_per_BU': 0.125, 'peak_process_KiB': 6686964, 'sample_bytes': 7128, 'settings': {'Pressure': 0.04}, 'solve_seconds': 7.467204704880714e-05, 'source': 'd4dafbc5caad118add0eb05304f3473845fae67002bf58b35d13bb0d8540a986', 'target': 'Tissue | Playback sample', 'version': 'strip.1', 'watch_bones': ['Arm.L', 'Carpus.L', 'Chest', 'Forearm.L', 'Front.L', 'Root', 'Shoulder.L', 'Spine', 'Wrist.L']}
+jump max error False 1.7669168284051295e-07
+jump max error True 2.5985762519553646e-07
+location QUATERNION 0.099999994
+current pose rejected location
+rotation QUATERNION 0.09673728
+current pose rejected rotation
+key 0.24600000286102294 0.2460000067949295 2c987a85e33bdfa2460042122e72fdcc4bb1c0c8f17855bf60fdcba10395d513
+earlier key rejected
+key 0.22200000286102295 0.22200000286102295 bde60f3cd03a7a15c7d65b23fb378ca183e2afe24ae59595cf48ecaca3fb1420
+key 0.24600000286102294 0.2460000067949295 2c987a85e33bdfa2460042122e72fdcc4bb1c0c8f17855bf60fdcba10395d513
+Tissue solve Strip 27d735b7f6a6
+Tissue built Bake Strip 27d735b7f6a6 5.350618661963381
+pose difference 0.012765645980834961
+Tissue solve Strip 1f344e29042a
+Tissue built Bake Strip 1f344e29042a 5.333310132031329
+material difference 0.04000002145767212
+Tissue solve Strip 1f344e29042a
+Failed 1f344e29042a. Retained 1f344e29042a. Expected finite F x N x 3 solved positions
+retained after failure Failed 1f344e29042a. Retained 1f344e29042a. Expected finite F x N x 3 solved positions
+restored previous valid result
+PASS
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-26 14:00:03)
+
+Blender quit

@@ -1,0 +1,9 @@
+00:00.209  blend            | Read blend: "/home/flupke/src/astra-games/renders/005/17/walk.blend"
+4228486e9022aadcccae3234cc9c19f42af0bf1a60cd2597083dbfbb4e294d3a []
+approved Bake Body e8c161bbc074 4228486e9022aadcccae3234cc9c19f42af0bf1a60cd2597083dbfbb4e294d3a {'digest': 'e8c161bbc074d7e338040ecc9ec93d6c0bb81e99d631c67e9b8980a5d3256d41', 'build_seconds': 3135.6204232570017, 'solve_seconds': 2936.129350061994, 'input_bytes': 144836395, 'layer_bytes': 741781810, 'sample_bytes': 110496540, 'guard_count': 2026, 'peak_process_KiB': 6686964}
+recapture 222.30156210192945 e8c161bbc074d7e338040ecc9ec93d6c0bb81e99d631c67e9b8980a5d3256d41 True
+Valid 1.0 drivers []
+PASS
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-26 14:00:03)
+
+Blender quit

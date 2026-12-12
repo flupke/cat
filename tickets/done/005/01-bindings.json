@@ -1,0 +1,151 @@
+{
+  "version": "5.2.3 LTS",
+  "action": "Walk | Stroll | 96 frames",
+  "fps": 24.0,
+  "metric": 1.0,
+  "physical_assumption": 0.125,
+  "left_blade_head": [
+    0.3869999945163727,
+    -0.5600000023841858,
+    2.1600000858306885
+  ],
+  "skin": {
+    "vertex_count": 74861,
+    "face_count": 75047,
+    "triangle_count": 149718,
+    "vertices_sha256": "8bc1c791f4a3cca4191426d35ce1e9913f20777a8b4c90158a10f67d819e8c58",
+    "tri_sha256": "2b589cd7d019466e39b7a6c85e981519a43cb27a863bb52da202d513c2876dd9"
+  },
+  "patches": {
+    "axilla": {
+      "count": 200,
+      "outside_rest_triangulation": 0
+    },
+    "chest": {
+      "count": 448,
+      "outside_rest_triangulation": 0
+    },
+    "flank": {
+      "count": 1224,
+      "outside_rest_triangulation": 0
+    },
+    "thigh": {
+      "count": 2754,
+      "outside_rest_triangulation": 0
+    },
+    "face": {
+      "count": 396,
+      "outside_rest_triangulation": 0
+    },
+    "tail": {
+      "count": 419,
+      "outside_rest_triangulation": 0
+    },
+    "Back.R": {
+      "count": 424,
+      "outside_rest_triangulation": 0
+    },
+    "Front.R": {
+      "count": 433,
+      "outside_rest_triangulation": 0
+    },
+    "Back.L": {
+      "count": 424,
+      "outside_rest_triangulation": 0
+    },
+    "Front.L": {
+      "count": 433,
+      "outside_rest_triangulation": 0
+    }
+  },
+  "groom": {
+    "Pepper | Brushed fur": {
+      "count": 196877,
+      "sha256": "d9756043c3704e53eaaabc593f117765820f13bb377b5783ed02108cb7f42eb0",
+      "modifiers": [
+        "Bind fur to skin triangles"
+      ]
+    },
+    "Pepper | Face coat": {
+      "count": 103000,
+      "sha256": "e0c662416ab44f5321f53bfd550b861e3746810cb7dae592c152dacb50d4e3ab",
+      "modifiers": [
+        "Bind fur to skin triangles"
+      ]
+    },
+    "Pepper | Paw coat": {
+      "count": 175000,
+      "sha256": "de0269924891263e9f0d3639b556a8d26ae91798860d4a032dcf14e22d778eb3",
+      "modifiers": [
+        "Bind fur to skin triangles"
+      ]
+    },
+    "Pepper | Undercoat": {
+      "count": 444609,
+      "sha256": "eb2c798dabc1fb027db87341da5c6d19beacf297ca203a38949d8d3ade4448b4",
+      "modifiers": [
+        "Bind fur to skin triangles"
+      ]
+    }
+  },
+  "bones": [
+    "Root",
+    "Spine",
+    "Pelvis",
+    "Thigh.R",
+    "Shin.R",
+    "Thigh.L",
+    "Shin.L",
+    "Tail.00",
+    "Tail.01",
+    "Tail.02",
+    "Tail.03",
+    "Tail.04",
+    "Tail.05",
+    "Tail.06",
+    "Tail.07",
+    "Chest",
+    "Neck",
+    "Head",
+    "Ear.R",
+    "Ear.L",
+    "Jaw",
+    "Tongue",
+    "Lip.L",
+    "Lip.R",
+    "Shoulder.R",
+    "Arm.R",
+    "Forearm.R",
+    "Shoulder.L",
+    "Arm.L",
+    "Forearm.L",
+    "Front.R",
+    "Front toe 1.R",
+    "Front toe 2.R",
+    "Front toe 3.R",
+    "Front toe 4.R",
+    "Carpus.R",
+    "Wrist.R",
+    "Back.R",
+    "Hock.R",
+    "Heel.R",
+    "Back toe 1.R",
+    "Back toe 2.R",
+    "Back toe 3.R",
+    "Back toe 4.R",
+    "Front.L",
+    "Front toe 1.L",
+    "Front toe 2.L",
+    "Front toe 3.L",
+    "Front toe 4.L",
+    "Carpus.L",
+    "Wrist.L",
+    "Back.L",
+    "Hock.L",
+    "Heel.L",
+    "Back toe 1.L",
+    "Back toe 2.L",
+    "Back toe 3.L",
+    "Back toe 4.L"
+  ]
+}

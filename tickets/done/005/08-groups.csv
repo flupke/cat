@@ -1,0 +1,25 @@
+test,group,origin,insertion,rest_cm3,first_contact_frame,first_with,mean_peak_abs_dJ,worst_frame,tet,signed_peak_dJ,peak_abs_whole_dJ,max_tendon_ratio
+blade,Triceps long.L,blade.L,ulna.L,10.915354,29.75,Latissimus.L,0.007204399,52.0,161,-0.013237214,0.000283293,1.00703106
+blade,Triceps lateral.L,humerus.L,ulna.L,2.8565892,43.5,Triceps long.L,0.004838202,52.0,119,-0.008215356,0.000265256,1.0052401
+blade,Infraspinatus.L,blade.L,humerus.L,3.299934,27.0,Deltoids.L,0.005942185,52.0,59,0.009231712,0.000127701,1.00667137
+blade,Deltoids.L,blade.L,humerus.L,2.1891357,27.0,Infraspinatus.L,0.004378889,40.0,50,-0.007700621,0.000277199,1.00257575
+blade,Serratus.L,ribs,blade.L,3.7457112,27.0,ribs,0.014094039,48.0,53,0.0249235,0.000269118,1.00412069
+blade,Teres major.L,blade.L,humerus.L,1.563687,30.75,Serratus.L,0.001783777,33.0,57,0.003036925,6.8729e-05,1.00108704
+blade,Pectorals.L,ribs,humerus.L,3.7281512,27.0,ribs,0.011446501,46.5,71,-0.030864825,0.000211579,1.01290307
+blade,Latissimus.L,ribs,humerus.L,4.3404263,27.0,ribs,0.009826991,54.125,65,0.016483057,0.000457313,1.00686004
+elbow,Triceps long.L,blade.L,ulna.L,10.915354,27.0,humerus.L,0.014878443,44.125,238,-0.026020803,0.000700866,1.04165113
+elbow,Triceps lateral.L,humerus.L,ulna.L,2.8565892,37.5,Triceps long.L,0.019800237,41.0,128,-0.045676259,0.00045365,1.01641267
+elbow,Infraspinatus.L,blade.L,humerus.L,3.299934,27.0,Deltoids.L,0.00591252,52.0,59,0.009231993,0.000109635,1.00667149
+elbow,Deltoids.L,blade.L,humerus.L,2.1891357,27.0,Infraspinatus.L,0.00428208,40.0,50,-0.006806677,0.000251352,1.0026419
+elbow,Serratus.L,ribs,blade.L,3.7457112,,,0.001831597,59.0,57,0.002566708,0.000105348,1.0005401
+elbow,Teres major.L,blade.L,humerus.L,1.563687,,,0.001723374,33.0,57,0.002809556,2.061e-06,1.00095134
+elbow,Pectorals.L,ribs,humerus.L,3.7281512,27.0,ribs,0.001822346,53.75,47,0.002890367,5.8012e-05,1.00413736
+elbow,Latissimus.L,ribs,humerus.L,4.3404263,30.5,Triceps long.L,0.003630742,33.375,69,0.00600008,0.000137069,1.00136295
+Stroll,Triceps long.L,blade.L,ulna.L,10.915354,27.0,Pectorals.L / Latissimus.L / humerus.L,0.020778656,58.0,238,0.035268378,0.000456501,1.02537419
+Stroll,Triceps lateral.L,humerus.L,ulna.L,2.8565892,32.0,Triceps long.L,0.020298722,40.875,128,-0.047529487,0.000526745,1.01688537
+Stroll,Infraspinatus.L,blade.L,humerus.L,3.299934,27.0,Deltoids.L / humerus.L,0.016763804,38.125,55,-0.030012944,0.000245446,1.01262395
+Stroll,Deltoids.L,blade.L,humerus.L,2.1891357,27.0,Infraspinatus.L,0.007257527,39.625,55,-0.016411227,0.000523102,1.00494721
+Stroll,Serratus.L,ribs,blade.L,3.7457112,27.5,blade.L,0.014051963,48.0,53,0.024912859,0.000259915,1.00412536
+Stroll,Teres major.L,blade.L,humerus.L,1.563687,31.0,Serratus.L,0.005092071,41.375,54,-0.00905327,0.000135737,1.00250664
+Stroll,Pectorals.L,ribs,humerus.L,3.7281512,27.0,Triceps long.L,0.015559387,48.125,47,0.036687397,0.00055582,1.01265819
+Stroll,Latissimus.L,ribs,humerus.L,4.3404263,27.0,Triceps long.L / ribs,0.016932305,38.5,62,-0.027158809,0.000555971,1.00789829

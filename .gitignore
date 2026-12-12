@@ -1,0 +1,21 @@
+# Local video previews
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[wW][eE][bB][mM]
+*.[mM][kK][vV]
+*.[aA][vV][iI]
+*.[mM]4[vV]
+*.[mM][pP][gG]
+*.[mM][pP][eE][gG]
+*.[mM][xX][fF]
+*.[oO][gG][vV]
+
+# Track reference files and final proofs beside each ticket.
+!/tickets/todo/[0-9][0-9][0-9]/*
+!/tickets/done/[0-9][0-9][0-9]/*
+
+# Blender save versions and render output
+*.blend[0-9]*
+*.blend@
+/src/reel/
+/renders/

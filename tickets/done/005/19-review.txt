@@ -1,0 +1,11 @@
+[{'codec_name': 'h264', 'width': 1920, 'height': 1080, 'r_frame_rate': '24/1', 'start_time': '0.000000', 'duration': '15.000000', 'nb_frames': '360'}, {'codec_name': 'aac', 'sample_rate': '48000', 'channels': 2, 'r_frame_rate': '0/0', 'start_time': '0.000000', 'duration': '15.000000', 'nb_frames': '705'}]
+channel 0 correlation 0.9998806237119147 peak 0.7901106
+channel 1 correlation 0.9999560290130767 peak 0.72095424
+motion highest [(np.float64(68.2199), 259), (np.float64(53.1045), 193), (np.float64(42.0067), 129), (np.float64(21.4561), 81), (np.float64(10.9355), 210), (np.float64(10.774), 209), (np.float64(10.3322), 211), (np.float64(10.2261), 208)]
+mae highest [(np.float64(2.2624), 255), (np.float64(2.2612), 251), (np.float64(2.2598), 258), (np.float64(2.2464), 256), (np.float64(2.238), 247), (np.float64(2.2275), 243), (np.float64(2.2271), 193), (np.float64(2.2216), 257)]
+p99 highest [(np.float64(7.0), 242), (np.float64(7.0), 241), (np.float64(7.0), 240), (np.float64(7.0), 239), (np.float64(7.0), 238), (np.float64(7.0), 237), (np.float64(7.0), 236), (np.float64(7.0), 235)]
+largest change within shot 1 (np.float64(3.639621913580247), 41)
+largest change within shot 81 (np.float64(7.1037319958847736), 88)
+largest change within shot 129 (np.float64(7.35673096707819), 173)
+largest change within shot 193 (np.float64(10.935462962962964), 210)
+largest change within shot 259 (np.float64(3.75820987654321), 331)

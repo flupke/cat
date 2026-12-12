@@ -1,0 +1,79 @@
+trial,metric,samples,min,at_frame,mean,max,at_frame
+Stroll,edge_drift_BU,769,3.1918912e-16,20.75,3.9600393e-16,5.6378513e-16,84.875
+Stroll,orthogonal_residual,769,4.4408921e-16,3.625,9.9650492e-16,2.4424907e-15,89.375
+Stroll,clearance_BU pelvis / femur.L,769,0.0030178893,17.875,0.0032411208,0.0036111921,89.75
+Stroll,clearance_BU femur.L / tibia.L,769,0.0041769827,5.625,0.0042706485,0.004412394,6.375
+Stroll,clearance_BU femur.L / fibula.L,769,0.034559209,1.75,0.034704141,0.034879398,91.0
+Stroll,clearance_BU tibia.L / hock.L,769,0.0052175252,96.625,0.005377814,0.0057295703,67.875
+Stroll,clearance_BU fibula.L / hock.L,769,0.011619451,34.5,0.011851453,0.012140108,32.0
+Stroll,clearance_BU tibia.L / fibula.L,769,0.0036258798,19.875,0.0036258798,0.0036258798,78.25
+Stroll,clearance_BU pelvis / femur.R,769,0.0030178893,1.875,0.0032409328,0.0036111875,73.75
+Stroll,clearance_BU femur.R / tibia.R,769,0.0041768877,5.75,0.00427011,0.0044121622,72.875
+Stroll,clearance_BU femur.R / fibula.R,769,0.034559224,17.75,0.034703318,0.034879398,75.0
+Stroll,clearance_BU tibia.R / hock.R,769,0.0052176276,16.625,0.0053778354,0.0057259512,83.875
+Stroll,clearance_BU fibula.R / hock.R,769,0.01161944,50.5,0.011851579,0.012140384,48.0
+Stroll,clearance_BU tibia.R / fibula.R,769,0.0036258798,3.875,0.0036258798,0.0036258798,97.0
+Stroll,center_error_BU femur.L,769,0,1.0,1.1405412e-17,1.110223e-16,96.625
+Stroll,center_error_BU tibia.L,769,0,1.5,1.5636526e-16,5.087681e-16,8.25
+Stroll,center_error_BU hock.L,769,0,1.125,1.7587882e-16,6.3777457e-16,83.875
+Stroll,control_delta_BU Thigh.L,769,1.3417605e-07,26.5,7.7698945e-07,1.3618275e-06,71.125
+Stroll,control_delta_BU Shin.L,769,3.8901725e-06,16.75,5.7316389e-06,7.6223161e-06,33.25
+Stroll,control_delta_BU Heel.L,769,0,1.125,1.7587882e-16,6.3777457e-16,83.875
+Stroll,control_delta_BU Back.L,769,1.8235327e-09,26.75,5.298919e-08,1.4123865e-07,95.375
+Stroll,flexion_deg knee.L,769,52.058349,27.0,67.875948,101.45839,4.375
+Stroll,flexion_deg hock.L,769,12.204564,74.0,58.229483,94.774489,2.0
+Stroll,hip_pitch_deg .L,769,-8.1533962,63.0,28.530153,59.147787,7.75
+Stroll,center_error_BU femur.R,769,0,1.0,1.1405412e-17,1.110223e-16,82.125
+Stroll,center_error_BU tibia.R,769,0,2.0,1.5972539e-16,6.6844278e-16,17.0
+Stroll,center_error_BU hock.R,769,0,2.0,1.6512809e-16,5.5511151e-16,71.375
+Stroll,control_delta_BU Thigh.R,769,1.2257533e-07,10.5,7.8829948e-07,1.4480086e-06,71.125
+Stroll,control_delta_BU Shin.R,769,3.8119671e-06,32.75,5.69929e-06,7.6095511e-06,18.125
+Stroll,control_delta_BU Heel.R,769,0,2.0,1.6512809e-16,5.5511151e-16,71.375
+Stroll,control_delta_BU Back.R,769,1.8235327e-09,10.75,5.2428761e-08,1.5519737e-07,79.375
+Stroll,flexion_deg knee.R,769,52.058347,11.0,67.869706,100.92474,20.25
+Stroll,flexion_deg hock.R,769,12.225199,58.0,58.181527,94.755683,18.0
+Stroll,hip_pitch_deg .R,769,-8.164761,79.0,28.579005,58.680256,23.75
+Stroll,other_AABB_gap_BU combined,769,0.14960257,28.0,0.1923022,0.27833744,68.375
+Stroll,other_AABB_gap_BU hip,769,0.13492564,7.75,0.18471342,0.27096037,68.625
+Stroll,other_AABB_gap_BU knee,769,0.22896215,53.875,0.31396613,0.35004131,74.0
+Stroll,other_AABB_gap_BU hock,769,0.33691737,1.0,0.33691737,0.33691737,97.0
+Stroll,peak_surface_speed_BU_s,768,1.6016927,26.875,3.0002137,4.3143814,7.0
+crouch,edge_drift_BU,113,2.5630539e-16,0.375,3.29916e-16,4.6837534e-16,1.875
+crouch,orthogonal_residual,113,4.4408921e-16,0.0,4.470367e-16,5.5511151e-16,5.625
+crouch,clearance_BU pelvis / femur.L,113,0.0032755509,3.5,0.0033444701,0.0034143128,9.375
+crouch,clearance_BU femur.L / tibia.L,113,0.0041768872,2.5,0.0042491411,0.0044091387,9.5
+crouch,clearance_BU femur.L / fibula.L,113,0.034559757,1.75,0.034753075,0.035010371,10.625
+crouch,clearance_BU tibia.L / hock.L,113,0.0052383081,12.0,0.0052929223,0.0054668008,5.875
+crouch,clearance_BU fibula.L / hock.L,113,0.011725934,0.0,0.011881216,0.012030007,4.75
+crouch,clearance_BU tibia.L / fibula.L,113,0.0036258798,5.0,0.0036258798,0.0036258798,10.25
+crouch,clearance_BU pelvis / femur.R,113,0.0032754925,3.5,0.0033444562,0.0034143127,9.375
+crouch,clearance_BU femur.R / tibia.R,113,0.0041768514,11.5,0.0042491377,0.0044091387,9.5
+crouch,clearance_BU femur.R / fibula.R,113,0.034559757,1.75,0.034753074,0.035010304,10.625
+crouch,clearance_BU tibia.R / hock.R,113,0.005238344,11.875,0.0052929233,0.0054668011,5.875
+crouch,clearance_BU fibula.R / hock.R,113,0.011725934,0.0,0.011881223,0.012030086,4.75
+crouch,clearance_BU tibia.R / fibula.R,113,0.0036258798,0.75,0.0036258798,0.0036258798,10.875
+crouch,center_error_BU femur.L,113,0,0.0,0,0,14.0
+crouch,center_error_BU tibia.L,113,0,0.125,1.5204246e-16,4.0412728e-16,11.125
+crouch,center_error_BU hock.L,113,0,1.125,1.5017474e-16,4.9960036e-16,3.625
+crouch,control_delta_BU Thigh.L,113,1.6731073e-07,14.0,3.1678521e-07,4.6787881e-07,12.375
+crouch,control_delta_BU Shin.L,113,4.1791674e-06,0.375,5.4330839e-06,6.542283e-06,13.125
+crouch,control_delta_BU Heel.L,113,0,1.125,1.5017474e-16,4.9960036e-16,3.625
+crouch,control_delta_BU Back.L,113,4.2637979e-08,0.0,4.2637979e-08,4.2637979e-08,14.0
+crouch,flexion_deg knee.L,113,68.260201,0.0,91.499847,112.46358,14.0
+crouch,flexion_deg hock.L,113,50.400157,0.0,58.309575,64.404564,14.0
+crouch,hip_pitch_deg .L,113,30.2241,0.0,45.554328,60.423069,14.0
+crouch,center_error_BU femur.R,113,0,0.0,0,0,14.0
+crouch,center_error_BU tibia.R,113,0,0.375,1.3211513e-16,4.002966e-16,12.625
+crouch,center_error_BU hock.R,113,0,1.625,1.5151655e-16,5.5511151e-16,8.5
+crouch,control_delta_BU Thigh.R,113,1.5574803e-07,1.375,3.0823344e-07,5.0240503e-07,12.375
+crouch,control_delta_BU Shin.R,113,4.1332306e-06,1.375,5.3175854e-06,6.3053176e-06,13.375
+crouch,control_delta_BU Heel.R,113,0,1.625,1.5151655e-16,5.5511151e-16,8.5
+crouch,control_delta_BU Back.R,113,4.2637979e-08,0.0,4.2637979e-08,4.2637979e-08,14.0
+crouch,flexion_deg knee.R,113,68.260201,0.0,91.499847,112.46358,14.0
+crouch,flexion_deg hock.R,113,50.400157,0.0,58.309575,64.404564,14.0
+crouch,hip_pitch_deg .R,113,30.2241,0.0,45.554328,60.423069,14.0
+crouch,other_AABB_gap_BU combined,113,0.087224068,14.0,0.21741177,0.33691737,0.0
+crouch,other_AABB_gap_BU hip,113,0.1250899,14.0,0.23791792,0.33691737,0.0
+crouch,other_AABB_gap_BU knee,113,0.22990675,7.125,0.29875918,0.33691737,0.0
+crouch,other_AABB_gap_BU hock,113,0.33691737,0.0,0.33691737,0.33691737,14.0
+crouch,peak_surface_speed_BU_s,112,0.018450728,14.0,0.69490572,1.0402601,7.0
