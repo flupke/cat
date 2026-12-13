@@ -19,3 +19,7 @@
 *.blend@
 /src/reel/
 /renders/
+
+# Presentation film and render scripts
+!/media/Inside-Pepper.mp4
+/film/__pycache__/
