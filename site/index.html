@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inside Pepper · A feline motion study</title>
+    <meta
+      name="description"
+      content="Watch a Blender kitten walk from the skeleton out. Explore all 37 research clips and measure how the skin slides over Pepper’s shoulder."
+    />
+    <meta
+      property="og:image"
+      content="https://flupke.github.io/cat/images/cover.webp"
+    />
+    <link rel="icon" href="pepper.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="data.js"></script>
+    <script defer src="player.js"></script>
+  </head>
+  <body>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="play" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M6 4Q6 2 8 3l13 8q1.5 1 0 2L8 21q-2 1-2-1Z"
+        />
+      </symbol>
+      <symbol id="pause" viewBox="0 0 24 24">
+        <path stroke-width="5" stroke-linecap="butt" d="M7 3v18M17 3v18" />
+      </symbol>
+      <symbol id="sound" viewBox="0 0 24 24">
+        <path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14" />
+      </symbol>
+      <symbol id="muted" viewBox="0 0 24 24">
+        <path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6" />
+      </symbol>
+      <symbol id="loop" viewBox="0 0 24 24">
+        <path d="M3 11V9q0-4 4-4h13m-4-4 4 4-4 4m5 4v2q0 4-4 4H4m4-4-4 4 4 4" />
+      </symbol>
+      <symbol id="expand" viewBox="0 0 24 24">
+        <path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" />
+      </symbol>
+      <symbol id="step" viewBox="0 0 24 24">
+        <path d="M5 5v14l11-7zM20 5v14" />
+      </symbol>
+      <symbol id="wave" viewBox="0 0 24 24">
+        <path stroke-width="2.5" d="M3 10v5m6-11v16m6-13v10m6-8v6" />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M6 18 18 6M6 6h12v12" />
+      </symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="find" viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="7" />
+        <path d="m15 15 6 6" />
+      </symbol>
+    </svg>
+
+    <header id="film">
+      <div class="wrap bar">
+        <a class="brand" href="#film"
+          ><img src="pepper.svg" width="38" height="35" alt="" />Pepper</a
+        >
+        <nav aria-label="Sections">
+          <a href="#film" aria-current="location">Film</a>
+          <a href="#research">Research</a>
+          <a href="#lab">Frame lab</a>
+        </nav>
+        <a
+          class="external"
+          href="https://github.com/flupke/cat"
+          aria-label="View on GitHub"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            stroke="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 .7a11.5 11.5 0 0 0-3.63 22.42c.58.1.79-.25.79-.56v-2.14c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.02 1.77 2.7 1.26 3.36.97.1-.75.4-1.26.74-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.25.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.64 1.58.24 2.75.12 3.04.74.81 1.18 1.84 1.18 3.09 0 4.43-2.69 5.4-5.26 5.69.42.36.78 1.06.78 2.14v3.14c0 .31.21.67.79.56A11.5 11.5 0 0 0 12 .7Z"
+            />
+          </svg>
+          <span>GitHub</span><svg><use href="#arrow" /></svg>
+        </a>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="feature" aria-label="Screening room">
+        <div id="player" tabindex="0" role="group" aria-label="Video player">
+          <video
+            playsinline
+            controls
+            preload="none"
+            src="video/Inside-Pepper.mp4"
+            poster="images/cover.webp"
+            aria-label="Inside Pepper"
+          ></video>
+          <button id="big" aria-label="Play film" hidden>
+            <svg><use href="#play" /></svg>
+          </button>
+          <div id="controls" hidden>
+            <input
+              id="seek"
+              type="range"
+              min="0"
+              max="69.333"
+              step="any"
+              value="0"
+              aria-label="Seek video"
+            />
+            <div class="toolbar">
+              <button id="toggle" aria-label="Play">
+                <svg><use href="#play" /></svg>
+              </button>
+              <button id="volume" aria-label="Mute">
+                <svg><use href="#sound" /></svg>
+              </button>
+              <span class="time"
+                ><span id="current">0:00</span> /
+                <span id="total">1:09</span></span
+              >
+              <button
+                id="prev"
+                aria-label="Previous frame"
+                title="Previous frame (,)"
+              >
+                <svg><use href="#step" /></svg>
+              </button>
+              <button id="next" aria-label="Next frame" title="Next frame (.)">
+                <svg><use href="#step" /></svg>
+              </button>
+              <button
+                id="repeat"
+                aria-label="Loop video"
+                title="Loop video"
+                aria-pressed="false"
+              >
+                <svg><use href="#loop" /></svg>
+              </button>
+              <select
+                id="speed"
+                aria-label="Playback speed"
+                title="Playback speed"
+              >
+                <option value=".25">0.25×</option>
+                <option value=".5">0.5×</option>
+                <option selected value="1">1×</option>
+                <option value="1.5">1.5×</option>
+                <option value="2">2×</option>
+              </select>
+              <button id="full" aria-label="Fullscreen" title="Fullscreen">
+                <svg><use href="#expand" /></svg>
+              </button>
+            </div>
+          </div>
+          <p id="error" role="alert" hidden>
+            Playback failed. <a id="original">Open the original video</a>
+          </p>
+        </div>
+        <aside>
+          <div id="main-info">
+            <span class="eyebrow"><i></i>Featured film</span>
+            <h1>Inside <em>Pepper</em></h1>
+            <p>
+              One kitten, one stride, 32 frames. A Blender cutaway reveals how
+              bones, muscles and sliding skin move together.
+            </p>
+            <div class="meta">
+              01:09 <b>·</b> 1080p <b>·</b> 24 fps <b>·</b> Stereo
+            </div>
+            <h3>Chapters</h3>
+            <div id="chapters"></div>
+          </div>
+          <div id="clip-info" hidden>
+            <button class="back">← Back to film</button>
+            <h2></h2>
+            <p></p>
+            <div class="meta"></div>
+            <a class="notes"
+              >Research notes <svg><use href="#arrow" /></svg
+            ></a>
+            <a href="#research">Browse clips ↓</a>
+          </div>
+        </aside>
+      </section>
+      <section id="research">
+        <div class="section-head">
+          <h2>Research library <span id="count"></span></h2>
+          <label class="search"
+            ><svg><use href="#find" /></svg
+            ><input
+              type="search"
+              placeholder="Search clips"
+              aria-label="Search clips"
+          /></label>
+        </div>
+        <div
+          class="filters"
+          role="group"
+          aria-label="Filter research by topic"
+        ></div>
+        <div id="grid"></div>
+        <button id="more">
+          Show more clips <svg><use href="#down" /></svg>
+        </button>
+        <p id="empty" hidden>
+          No matching clips. <button>Clear filters</button>
+        </p>
+      </section>
+      <section id="lab">
+        <div>
+          <span class="eyebrow"><i></i>Frame lab</span>
+          <h2>What happened at <em>frame 37?</em></h2>
+          <p>
+            A dark notch appeared behind the left foreleg. We measured the same
+            200 triangles in 3D, even the ones hidden in the crease. At frame 37
+            the original patch had lost nearly half its area.
+          </p>
+          <p>
+            Drag through the stride to compare each version with its own frame
+            27. Above the dashed 100% line the patch has stretched. The distance
+            measures how far the skin has moved from where the shoulder blade
+            would have carried it.
+          </p>
+          <a
+            class="notes"
+            href="https://github.com/flupke/cat/blob/main/tickets/done/005/18-regression.md"
+            >Read the measurements <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+        <div class="study">
+          <img
+            id="comparison"
+            src="images/37.webp"
+            width="1040"
+            height="344"
+            loading="lazy"
+            alt="Shoulder crease on the original and revised walks"
+          />
+          <div class="values">
+            Original <output id="before"></output> Sliding skin
+            <output id="after"></output>
+          </div>
+          <svg
+            id="plot"
+            viewBox="0 0 620 120"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path d="M0 60H620" stroke-dasharray="4 5" stroke="#65666b" />
+            <polyline id="old" />
+            <polyline id="new" />
+            <path id="cursor" d="M0 0V120" />
+          </svg>
+          <input
+            id="frame"
+            aria-label="Stride frame"
+            type="range"
+            min="27"
+            max="58"
+            value="37"
+          />
+          <div class="readout">
+            <label for="frame">Frame <output id="pose">37</output></label
+            ><span>Skin travel <output id="travel"></output></span>
+          </div>
+        </div>
+      </section>
+      <section id="notebook">
+        <h2>Build notes</h2>
+        <details>
+          <summary>How the paws carry the body</summary>
+          <p>
+            Right hind, right front, left hind, left front. Touchdowns fall on
+            frames 27, 33, 43 and 49. The hind paw steps into the print the
+            front paw left behind. The largest measured offset was 0.001831
+            Blender units, about 0.23 mm at the model’s assumed scale.
+          </p>
+          <a
+            href="https://github.com/flupke/cat/blob/main/tickets/done/003/ticket.md"
+            >Gait references and Muybridge’s plate 716 ↗</a
+          >
+          <a
+            href="https://github.com/flupke/cat/blob/main/tickets/done/004/ticket.md"
+            >Pad and claw checks ↗</a
+          >
+        </details>
+        <details>
+          <summary>Why a better fold failed the test</summary>
+          <p>
+            An early spring model kept 89.3% of the patch area at frame 37. It
+            also produced 1,190 pairs of crossing triangles. The full rebuild
+            used 25 rigid supports and 40 muscle groups. Across 770 swept checks
+            the reviewers found no crossings. The trade-off was a 52 minute, 16
+            second rebuild.
+          </p>
+          <a
+            href="https://github.com/flupke/cat/blob/main/tickets/done/005/ticket.md"
+            >Experiments and solver notes ↗</a
+          >
+          <a
+            href="https://github.com/flupke/cat/blob/main/tickets/done/005/17-body.md"
+            >Rebuild timings ↗</a
+          >
+        </details>
+        <details>
+          <summary>What the simulation can tell us</summary>
+          <p>
+            The rig supplies the walk and the muscle drives are estimates. The
+            solver predicts how the tissue responds. The largest whole-muscle
+            volume error was 0.097%, yet one small element changed by 4.77%.
+            Refining the mesh almost halved the predicted peak contact force in
+            one test.
+          </p>
+          <a
+            href="https://github.com/flupke/cat/blob/main/tickets/done/005/06-pressure.md"
+            >Pressure tests ↗</a
+          >
+          <a
+            href="https://github.com/flupke/cat/blob/main/tickets/done/005/18-strain.csv"
+            >Skin area data (CSV) ↗</a
+          >
+        </details>
+        <details>
+          <summary>How the camera sees through the coat</summary>
+          <p>
+            A Python script splits every triangle that crosses the moving plane.
+            Staggering the cuts exposes blue skin, gold fat and teal fascia at
+            once. Cycles traced the shots with 32 to 160 samples per pixel. The
+            edit and the score can change without tracing the shots again.
+          </p>
+          <a href="https://github.com/flupke/cat/blob/main/film/section.py"
+            >Section code ↗</a
+          >
+          <a href="https://github.com/flupke/cat/blob/main/film/music.py"
+            >Score ↗</a
+          >
+          <a href="https://github.com/flupke/cat#render-the-film"
+            >Render the film ↗</a
+          >
+        </details>
+      </section>
+      <footer>
+        <p>
+          Built in Blender with Python and Codex. Reference walks S1 and S2 by
+          <a href="https://doi.org/10.1371/journal.pone.0003808"
+            >Bishop, Pai &amp; Schmitt (2008)</a
+          >, <a href="https://creativecommons.org/licenses/by/">CC BY</a>.
+          Re-encoded for playback.
+        </p>
+        <a href="#film">Back to top ↑</a>
+      </footer>
+    </main>
+  </body>
+</html>
