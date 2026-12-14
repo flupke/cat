@@ -1,8 +1,8 @@
 # Inside Pepper
 
-[![Inside Pepper. A black kitten walks, then a moving cutaway reveals the bones, muscles and connective tissue under the coat.](media/Inside-Pepper.gif)](https://github.com/flupke/cat/raw/refs/heads/main/media/Inside-Pepper.mp4)
+[![Inside Pepper. A black kitten walks, then a moving cutaway reveals the bones, muscles and connective tissue under the coat.](media/Inside-Pepper.gif)](https://flupke.github.io/cat/)
 
-**[Watch the film with sound](https://github.com/flupke/cat/raw/refs/heads/main/media/Inside-Pepper.mp4)** · 1 min 9 s · 1080p · 24 fps · [Render it yourself](#render-the-film)
+**[Watch the film](https://flupke.github.io/cat/)** · [37 research clips](https://flupke.github.io/cat/#research) · [Frame lab](https://flupke.github.io/cat/#lab) · [Original MP4](https://github.com/flupke/cat/raw/refs/heads/main/media/Inside-Pepper.mp4) · [Render it yourself](#render-the-film)
 
 Pepper is a black kitten built in Blender. One stride takes 32 frames. Watch the toes at 0:12, the coat open at 0:16 and the shoulder blade slide under the skin at 0:45. At 0:52, the film pauses on the pose that made us rebuild the shoulder.
 
@@ -79,3 +79,9 @@ python3 film/render.py --height 2160
 [The renderer](film/render.py) defaults to OptiX. Use `--device CPU` for a CPU render. [Cycles](film/studio.py) traces 32 to 160 samples per pixel with adaptive sampling and denoising. The height scales the cameras' output, comparison panels, type and charts together.
 
 Outputs go under `renders/`. Rerun the same command after an interruption to reuse completed frames. Changing the resolution, device, Blender inputs or scene scripts selects a new cache. The [edit](film/edit.py) and [original score](film/music.py) can change without retracing the shots.
+
+## Preview the site
+
+The site source lives on [`gh-pages`](https://github.com/flupke/cat/tree/gh-pages/site). With that branch and the original videos available locally, run `python3 site/build.py` from the repository root. FFmpeg and FFprobe generate seekable H.264 copies and WebP stills. Open `renders/pages/index.html` to preview the result offline. The [Pages workflow](https://github.com/flupke/cat/blob/gh-pages/.github/workflows/pages.yml) publishes this directory on pushes to `gh-pages`.
+
+[The clip index](https://github.com/flupke/cat/blob/gh-pages/site/clips.csv) pairs each video with its viewing notes and poster time in seconds. The frame lab reads the original and revised strain measurements and the blade tracking data from ticket 005. If you recut the film, update the chapter frames in [the player](https://github.com/flupke/cat/blob/gh-pages/site/player.js) and the comparison frame offsets in [the build script](https://github.com/flupke/cat/blob/gh-pages/site/build.py).
